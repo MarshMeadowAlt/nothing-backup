@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/nothing](https://github.com/MarshMeadow/nothing)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 <div align="center">
 
 # .
